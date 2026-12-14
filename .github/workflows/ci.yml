@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: Basic CI
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Basic check
+        run: |
+          echo "CI 基础流程已就绪。"
+          echo "TODO: 根据项目技术栈添加依赖安装、lint、test、build 步骤。"
